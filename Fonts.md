@@ -1,4 +1,3 @@
-# Font handling
 ## Version
 The notes in this document apply to RC-15 and above.
 
