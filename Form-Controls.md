@@ -116,6 +116,7 @@ input[type="text"] {
   + ```<input type="reset" value="control-text"/>``` (resets form to default values)
 
 ## Open issues
++ <s>[#252](https://github.com/danfickle/openhtmltopdf/issues/252) Form controls not correctly positioned</s> - Fixed in RC15.
 + The checkbox group functionality appears to be broken (with all checkboxes in the group toggling when one is pressed).
 + Given the character encoding issue mentioned above, we need to investigate alternate ways of submitting the form such as submitting the entire document with saved form.
 + [#151](https://github.com/danfickle/openhtmltopdf/issues/151) NPE when no name attribute is provided on form control. Workaround: Make sure all form controls have a name attribute set.
