@@ -80,6 +80,7 @@ input[type="text"] {
 ````
 ## Additional notes
 + The ```name``` attribute is compulsory (except for submit buttons). It should consist only of [a-zA-Z0-9] and the '.' character in the case of nested fields.
++ Form controls must be contained within a ```<form>``` element.
 + With the addition of a submit button, the form can be submitted to a URL as specified by the action attribute on the form. However, due to [ambiguity in the character encoding used](https://stackoverflow.com/a/13901729), this may not be much use unless you can guarantee clients only use one reader and one language in forms.
 + List of controls an optional attributes supported:
   + ```<input type="text" name="control-name"/>```:
@@ -118,6 +119,7 @@ input[type="text"] {
 ## Open issues
 + <s>[#252](https://github.com/danfickle/openhtmltopdf/issues/252) Form controls not correctly positioned</s> - Fixed in RC15.
 + The checkbox group functionality appears to be broken (with all checkboxes in the group toggling when one is pressed).
++ Form control placement is not transform aware, therefore form controls must not be contained in a transformed element.
 + Given the character encoding issue mentioned above, we need to investigate alternate ways of submitting the form such as submitting the entire document with saved form.
 + [#151](https://github.com/danfickle/openhtmltopdf/issues/151) NPE when no name attribute is provided on form control. Workaround: Make sure all form controls have a name attribute set.
 + [#183](https://github.com/danfickle/openhtmltopdf/issues/183) NPE when no font is resolved at form creation. Workaround: Always use an ```em``` unit in CSS for the control size.
