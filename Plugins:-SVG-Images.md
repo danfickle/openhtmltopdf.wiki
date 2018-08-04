@@ -35,7 +35,20 @@ public static void main(String... args) throws Exception {
 + SVG content, like other XML, should only come from a trusted source.
 + For info on using fonts with SVG, see [fonts page](Fonts).
 + From RC15, if you have the SVG plugin loaded and an external image ends with ```.svg``` it will be rendered as SVG.
-+ URIs (for content such as raster images) in the SVG will NOT be resolved through any font resolver configured on the builder.
 
 ## SVG sizing
-+ TODO
++ The size of the SVG box is determined by CSS and attributes in the following order, from highest priority to lowest:
+  + ```max-width```/```max-height``` CSS properties
+  + ```width```/```height``` CSS properties
+  + ```width```/```height``` attributes (unit-less integers declaring the size in pixels)
+  + ```viewBox``` attribute (four unit-less integers, the last two of which are treated as declaring the size in pixels)
+  + default dimensions (400px x 400px)
++ The actual SVG image will ONLY be scaled to fit the box if the size is provided by CSS properties AND either the ```width``` and ```height``` attributes are valid or a valid ```viewBox``` attribute is provided.
++ The aspect ratio of the image will always be preserved.
+
+## Open issues
++ ```min-height```/```min-width``` are not implemented.
++ Chrome seems to use ```display: inline-block``` while we use a default of ```block```.
++ Chrome seems to only scale if a ```viewBox``` attribute is present while we also scale if ```width```/```height``` attributes are provided.
++ ```page-break-inside: avoid``` is ignored on ```svg``` elements and they can be rendered over two or more pages.
++ URIs (for content such as raster images) in the SVG will NOT be resolved through any URI resolver configured on the builder.
