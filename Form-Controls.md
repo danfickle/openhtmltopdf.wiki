@@ -81,6 +81,7 @@ input[type="text"] {
 ## Additional notes
 + The ```name``` attribute is compulsory (except for submit buttons). It should consist only of [a-zA-Z0-9] and the '.' character in the case of nested fields.
 + Form controls must be contained within a ```<form>``` element.
++ If using custom css, form controls must have the ```display``` property set to either ```block``` or ```inline-block```.
 + With the addition of a submit button, the form can be submitted to a URL as specified by the action attribute on the form. However, due to [ambiguity in the character encoding used](https://stackoverflow.com/a/13901729), this may not be much use unless you can guarantee clients only use one reader and one language in forms.
 + List of controls an optional attributes supported:
   + ```<input type="text" name="control-name"/>```:
