@@ -144,5 +144,11 @@ This project is now able to produce PDF documents which are accessible to screen
 + Test your output documents with the [PDF Accessibility Checker or PAC](https://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html). This is Windows software and is free (though not open-source). Pay special attention to the screen-reader preview (making sure the text in the proper order and markup).
 + Also consider testing with actual screen-reader software.
 
+## Implementation
+You can see:
++ The [original PDF/UA issue](https://github.com/danfickle/openhtmltopdf/issues/79).
++ The [PDF/UA pull-request](https://github.com/danfickle/openhtmltopdf/pull/315).
++ The [main PDF/UA implementation source file](https://github.com/danfickle/openhtmltopdf/blob/open-dev-v1/openhtmltopdf-pdfbox/src/main/java/com/openhtmltopdf/pdfboxout/PdfBoxAccessibilityHelper.java).
+
 ## Acknowledgments
 This PDF/UA implementation is indebted to the work of [@chris271](https://github.com/chris271) at [StackOverflow](https://stackoverflow.com/questions/49682339/how-can-i-create-an-accessible-pdf-with-java-pdfbox-2-0-8-library-that-is-also-v) and [Github](https://github.com/chris271/UAPDFBox).
