@@ -139,12 +139,17 @@ This project is now able to produce PDF documents which are accessible to screen
 + Avoid, if possible, images over two or more pages.
 + Nest header levels correctly (`h1`, `h2`, etc).
 + This implementation does not yet cover form controls, such as the `input` element.
-+ Review the [Section 508 PDF requirements](https://www.hhs.gov/web/section-508/making-files-accessible/index.html#pdf).
 
 ## Testing
 + Test your output documents with the [PDF Accessibility Checker or PAC](https://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html). This is Windows software and is free (though not open-source). Pay special attention to the screen-reader preview (making sure the text in the proper order and markup).
 + Test with Acrobat Pro, if available.
 + Also consider testing with actual screen-reader software.
+
+## Further Resources
++ [Section 508 PDF requirements](https://www.hhs.gov/web/section-508/making-files-accessible/index.html#pdf)
++ [Matterhorn Protocol](https://www.pdfa.org/wp-content/until2016_uploads/2014/06/MatterhornProtocol_1-02.pdf)
++ [Guidelines for Tagged PDF](https://www.pdfa.org/wp-content/until2016_uploads/2015/12/StructureElementsBestPracticeGuide_2016-01-19.pdf)
++ [WCAG PDF Techniques](https://www.w3.org/TR/WCAG-TECHS/pdf.html)
 
 ## Implementation
 You can see:
