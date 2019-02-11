@@ -13,7 +13,7 @@ With the help of the `PdfVisualTester` class, regression testing is easy. Firstl
         
         // Load expected PDF document from resources, change class below. 
         byte[] expectedPdfBytes;
-        try (InputStream expectedIs = DefaultTestBed.class.getResourceAsStream(EXPECTED_RES_PATH)) {
+        try (InputStream expectedIs = DefaultTestBed.class.getResourceAsStream(EXPECTED_RES_PATH + resource + ".pdf")) {
             expectedPdfBytes = IOUtils.toByteArray(expectedIs);
         }
         
