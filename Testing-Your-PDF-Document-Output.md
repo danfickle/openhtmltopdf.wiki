@@ -75,6 +75,7 @@ This code is based heavily on [pdfcompare](https://github.com/red6/pdfcompare) b
 ## Imports
 Here are some of the imports required to run the above code:
 ````
+import static org.junit.Assert.assertTrue;
 import com.openhtmltopdf.pdfboxout.visualtester.PdfVisualTester;
 import com.openhtmltopdf.pdfboxout.visualtester.PdfVisualTester.PdfCompareResult;
 import java.io.InputStream;
@@ -82,4 +83,5 @@ import java.nio.file.Files;
 import java.nio.file.Paths;
 import java.io.File;
 import javax.imageio.ImageIO;
+import org.junit.Test;
 ````
