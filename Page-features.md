@@ -290,7 +290,7 @@ Still missing is ```-fs-keep-wfsith-inline```, as I haven't yet figured out its 
 
 ## Open issues
 + [#238](https://github.com/danfickle/openhtmltopdf/issues/238) ```page:last``` is not supported. Support could be complicated by the fact that empty pages are removed late in the rendering process.
-+ [#233](https://github.com/danfickle/openhtmltopdf/issues/233) White page added with named page.
++ <s>[#233](https://github.com/danfickle/openhtmltopdf/issues/233) White page added with named page.</s> - Add a CSS rule: `body { margin-top: 0; }` as a simple workaround.
 + [#230](https://github.com/danfickle/openhtmltopdf/issues/230) Page size slightly off
 + [#202](https://github.com/danfickle/openhtmltopdf/issues/202) Paginated tables that start at top of page have incorrect header layout
 + [#119](https://github.com/danfickle/openhtmltopdf/issues/119) First page determines body element width
