@@ -53,7 +53,7 @@ td {
 </body>
 </html>
 ````
-The example above will insert up to ten pages with cut-off content.
+The example above will insert up to ten pages with cut-off content. You can look at [the generated PDF with one overflow page](https://github.com/danfickle/openhtmltopdf/files/2948071/overflow.pdf).
 
 ## Notes
 + Cut off pages do not impact the `page` or `pages` counter.
