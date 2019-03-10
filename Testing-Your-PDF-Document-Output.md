@@ -1,4 +1,4 @@
-**NOTE:** This is pre-release documentation. The visual regression API will be released with RC-18.
+**NOTE:** The visual regression API was released with RC-18.
 
 It is recommended that you setup automatic regression testing for the PDF documents your program creates. Not only will this mean that problems (either with this project or your own code) will come to light sooner, it will also help this project spot visual regressions as soon as a release is made.
 
