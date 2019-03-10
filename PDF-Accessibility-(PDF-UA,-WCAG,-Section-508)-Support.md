@@ -1,4 +1,4 @@
-**Note:** This is pre-release documentation. PDF/UA support will be released with RC-18.
+**Note:** PDF/UA support was released with RC-18.
 
 This project is now able to produce PDF documents which are accessible to screen readers, in compliance with standards like PDF/UA, Section 508 and WCAG 2. As well as being important to screen-reader users, many governments now require that PDF documents submitted be accessible.
 
