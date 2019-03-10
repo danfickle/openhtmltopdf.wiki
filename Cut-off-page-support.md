@@ -1,4 +1,4 @@
-**NOTE:** Cut-off page support will be released with RC-18 shortly. This is pre-release documentation.
+**NOTE:** Cut-off page support was released with RC-18.
 
 Consider the following example:
 ````html
