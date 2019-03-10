@@ -1,4 +1,4 @@
-**NOTE**: Proper PDF/A support will be released shortly with RC18. This is pre-release documentation.
+**NOTE**: Proper PDF/A support was released with RC-18.
 
 An [overview of PDF/A at Wikipedia](https://en.wikipedia.org/wiki/PDF/A).
 
