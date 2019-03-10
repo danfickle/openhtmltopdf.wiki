@@ -15,6 +15,7 @@ public static void main(String... args) throws Exception {
         try (OutputStream os = new FileOutputStream("/Users/me/Documents/pdf-issues/output/circle.pdf")) {
             PdfRendererBuilder builder = new PdfRendererBuilder();
             builder.withUri("file:///Users/me/Documents/pdf-issues/circle.html");
+            builder.useFastMode();
             builder.toStream(os);
             builder.useSVGDrawer(new BatikSVGDrawer()); // Load SVG support plugin
             builder.run();
