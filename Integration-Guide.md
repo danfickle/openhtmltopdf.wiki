@@ -40,13 +40,6 @@ Add these to your maven dependencies section as needed:
   		<artifactId>openhtmltopdf-rtl-support</artifactId>
   		<version>${openhtml.version}</version>
   	</dependency>
-  	
-  	<dependency>
-        <!-- Optional, leave out if you do not need HTML5 parsing support. -->
-  		<groupId>com.openhtmltopdf</groupId>
-  		<artifactId>openhtmltopdf-jsoup-dom-converter</artifactId>
-  		<version>${openhtml.version}</version>
-  	</dependency>
   	 
   	<dependency>
   	    <!-- Optional, leave out if you do not need logging via slf4j. -->
@@ -114,10 +107,10 @@ builder.defaultTextDirection(TextDirection.LTR); // OR RTL
 ````
 
 ### HTML5 PARSER SUPPORT
-While Open HTML to PDF works with a standard w3c DOM, the project provides a converter from the Jsoup HTML5 parser provided Document to
+While Open HTML to PDF works with a standard w3c DOM, the JSoup project provides a converter from the Jsoup HTML5 parser provided Document to
 a w3c DOM Document. This allows you to parse and use HTML5, rather than the default strict XML required by the project.
 
-Then you can use one of the ````Jsoup.parse```` methods to parse HTML5 and ````DOMBuilder.jsoup2DOM```` to convert the Jsoup document to a w3c DOM one.
+Then you can use one of the ````Jsoup.parse```` methods to parse HTML5 and ````W3CDom::fromJsoup```` to convert the Jsoup document to a w3c DOM one.
 ````java
 	public org.w3c.dom.Document html5ParseDocument(String urlStr, int timeoutMs) throws IOException 
 	{
@@ -130,11 +123,13 @@ Then you can use one of the ````Jsoup.parse```` methods to parse HTML5 and ````D
 		else {
 			doc = Jsoup.parse(url, timeoutMs);	
 		}
-		
-		return DOMBuilder.jsoup2DOM(doc);
+		// Should reuse W3CDom instance if converting multiple documents.
+		return new W3CDom().fromJsoup(doc);
 	}
 ````
 Then you can set the renderer document with ````builder.withW3cDocument(doc, url)```` in place of ````builder.withUri(url)````.
+
+**NOTE:** This project previously provided a JSoup DOM converter module to do the same thing. This module is now deprecated and will be removed in RC21. Please migrate now.
 
 ### PLUGGABLE HTTP CLIENT
 Open HTML to PDF makes it simple to plugin an external client for HTTP and HTTPS requests. In fact this is recommended if you are using
