@@ -44,8 +44,7 @@
 	   /* We can also place an element in a margin box. This allows for formatting
 	    * of content in the margin box. The element must have a position of a named
 	    * running position. Any name can be used, provided it is a valid CSS identifier. 
-           * See [#352](https://github.com/danfickle/openhtmltopdf/issues/352) for multi line 
-           * header example with rich formatting.
+           * See danfickle/openhtmltopdf#352 for multi line header example with rich formatting.
            */
 	   content: element(header);	
 	}
