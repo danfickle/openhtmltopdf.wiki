@@ -43,7 +43,10 @@
 	@bottom-right {
 	   /* We can also place an element in a margin box. This allows for formatting
 	    * of content in the margin box. The element must have a position of a named
-	    * running position. Any name can be used, provided it is a valid CSS identifier. */
+	    * running position. Any name can be used, provided it is a valid CSS identifier. 
+           * See [#352](https://github.com/danfickle/openhtmltopdf/issues/352) for multi line 
+           * header example with rich formatting.
+           */
 	   content: element(header);	
 	}
 }
@@ -294,6 +297,4 @@ Still missing is ```-fs-keep-wfsith-inline```, as I haven't yet figured out its 
 + [#230](https://github.com/danfickle/openhtmltopdf/issues/230) Page size slightly off
 + [#202](https://github.com/danfickle/openhtmltopdf/issues/202) Paginated tables that start at top of page have incorrect header layout
 + [#119](https://github.com/danfickle/openhtmltopdf/issues/119) First page determines body element width
-
-
 
