@@ -47,6 +47,19 @@ public static void main(String... args) throws Exception {
 + The actual SVG image will ONLY be scaled to fit the box if the size is provided by CSS properties AND either the ```width``` and ```height``` attributes are valid or a valid ```viewBox``` attribute is provided.
 + The aspect ratio of the image will always be preserved.
 
+## SVG Sprites
+
+Openhtmltopdf supports sprites. You can use it like this: 
+
+```
+<svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" width="20" height="20">
+   <use xlink:href="img/sprites/brands.svg#my-awesome-brand"></use>
+</svg>
+```
+
+Pay attention if using relative (`img/sprite.svg`) or absolute (`/img/sprite.svg`) paths. 
+You can also use a remote file for a sprite: `<use xlink:href="http://localhost:8080/img/sprites/solid.svg#my-sprite" ></use>`
+
 ## Open issues
 + ```min-height```/```min-width``` are not implemented.
 + Chrome seems to use ```display: inline-block``` while we use a default of ```block```.
