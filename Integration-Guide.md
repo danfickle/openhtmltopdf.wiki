@@ -231,7 +231,7 @@ Add the appropriate maven module and include this line in your builder code for 
 ````
 For MathML support:
 ````java
-  builder..useMathMLDrawer(new MathMLDrawer());
+  builder.useMathMLDrawer(new MathMLDrawer());
 ````
 
 ### IMAGE OUTPUT
