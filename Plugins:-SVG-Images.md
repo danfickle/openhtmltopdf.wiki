@@ -34,6 +34,7 @@ public static void main(String... args) throws Exception {
 ## Notes
 + The ```svg``` element must include the namespace attribute: ```xmlns="http://www.w3.org/2000/svg"```
 + SVG content, like other XML, should only come from a trusted source.
++ From RC21, the default constructor for `BatikSVGDrawer` hooks into Batik to disallow scripts and external resource requests. If you'd like the old behavior that allowed external resource requests (including `file://`) and possibly scripts please use the new constructor: `builder.useSVGDrawer(new BatikSVGDrawer(SvgScriptMode.INSECURE_ALLOW_SCRIPTS, SvgExternalResourceMode.INSECURE_ALLOW_EXTERNAL_RESOURCE_REQUESTS));`.
 + For info on using fonts with SVG, see [fonts page](Fonts).
 + From RC15, if you have the SVG plugin loaded and an external image ends with ```.svg``` it will be rendered as SVG.
 
@@ -49,7 +50,7 @@ public static void main(String... args) throws Exception {
 
 ## SVG Sprites
 
-Openhtmltopdf supports sprites. You can use it like this: 
+Openhtmltopdf supports sprites. You can use it like this (note this example requires external resource requests to be enabled): 
 
 ```
 <svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" width="20" height="20">
