@@ -40,6 +40,7 @@ public static void main(String... args) throws Exception {
 
 ## SVG sizing
 + The size of the SVG box is determined by CSS and attributes in the following order, from highest priority to lowest:
+  + `min-width`/`min-height` CSS properties
   + ```max-width```/```max-height``` CSS properties
   + ```width```/```height``` CSS properties
   + ```width```/```height``` attributes (unit-less integers declaring the size in pixels)
@@ -62,8 +63,9 @@ Pay attention if using relative (`img/sprite.svg`) or absolute (`/img/sprite.svg
 You can also use a remote file for a sprite: `<use xlink:href="http://localhost:8080/img/sprites/solid.svg#my-sprite" ></use>`
 
 ## Open issues
-+ ```min-height```/```min-width``` are not implemented.
++ <s>```min-height```/```min-width``` are not implemented</s>. Implemented in version `1.0.0`.
 + Chrome seems to use ```display: inline-block``` while we use a default of ```block```.
 + Chrome seems to only scale if a ```viewBox``` attribute is present while we also scale if ```width```/```height``` attributes are provided.
 + ```page-break-inside: avoid``` is ignored on ```svg``` elements and they can be rendered over two or more pages.
 + URIs (for content such as raster images) in the SVG will NOT be resolved through any URI resolver configured on the builder.
++ Multiple identical SVGs are not cached, even if included using the `img` tag.
