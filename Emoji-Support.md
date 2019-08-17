@@ -196,6 +196,9 @@ public class EmojReplacer {
     }
 ````
 
+## Result
+![emoji-screenshot](https://user-images.githubusercontent.com/1415728/63208345-312d3b80-c116-11e9-8683-3462a061fa61.png)
+
 ## Limitations
 + The user will not be able to copy and paste emoji properly in the resulting document as they have been replaced with SVG images.
 + SVG images are not cached in the document, meaning multiple usage of an emoji will result in the same image being inserted multiple times.
