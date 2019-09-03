@@ -191,6 +191,15 @@ table {
     */
     /* -fs-page-break-min-height: 100px; */
 }
+.continued:before {
+    /**
+     * For repeated table headers (<thead> elements), show " - Continued"
+     * before each table header repeat on subsequent (not initial) pages.
+     * See https://github.com/danfickle/openhtmltopdf/pull/32
+     */
+    content: " - Continued";
+    visibility: -fs-table-paginate-repeated-visible;
+}
 
 named-page {
   page-break-before: always;
@@ -265,6 +274,29 @@ Line 11
     <tr><td>Footer 1.1</td><td>Footer 1.2</td></tr>
   </tfoot>
   
+  <tbody>
+    <tr><td>Cell 1.1</td><td>Cell 1.2</td></tr>
+    <tr><td>Cell 2.1</td><td>Cell 2.2</td></tr>
+    <tr><td>Cell 3.1</td><td>Cell 3.2</td></tr>
+    <tr><td>Cell 4.1</td><td>Cell 4.2</td></tr>
+    <tr><td>Cell 5.1</td><td>Cell 5.2</td></tr>
+    <tr><td>Cell 6.1</td><td>Cell 6.2</td></tr>
+    <tr><td>Cell 7.1</td><td>Cell 7.2</td></tr>
+    <tr><td>Cell 8.1</td><td>Cell 8.2</td></tr>
+    <tr><td>Cell 9.1</td><td>Cell 9.2</td></tr>
+    <tr><td>Cell 10.1</td><td>Cell 10.2</td></tr>
+  </tbody>
+</table>
+<table>
+  <caption>Paginated Table with "Continued" header</caption>
+
+  <thead>
+    <!-- 
+        If the table extends to multiple pages,
+        the header will show "My Table - Continued" in the repeating header.
+    -->
+    <tr><th colspan="2"><h2>My Table<span class="continued"></span></h2></th></tr>
+  </thead>
   <tbody>
     <tr><td>Cell 1.1</td><td>Cell 1.2</td></tr>
     <tr><td>Cell 2.1</td><td>Cell 2.2</td></tr>
