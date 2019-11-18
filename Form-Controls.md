@@ -122,5 +122,5 @@ input[type="text"] {
 + The checkbox group functionality appears to be broken (with all checkboxes in the group toggling when one is pressed).
 + Form control placement is not transform aware, therefore form controls must not be contained in a transformed element.
 + Given the character encoding issue mentioned above, we need to investigate alternate ways of submitting the form such as submitting the entire document with saved form.
-+ [#151](https://github.com/danfickle/openhtmltopdf/issues/151) NPE when no name attribute is provided on form control. Workaround: Make sure all form controls have a name attribute set.
++ <s>[#151](https://github.com/danfickle/openhtmltopdf/issues/151) NPE when no name attribute is provided on form control. Workaround: Make sure all form controls have a name attribute set.</s> - Fixed in 1.0.1.
 + [#183](https://github.com/danfickle/openhtmltopdf/issues/183) NPE when no font is resolved at form creation. Workaround: Always use an ```em``` unit in CSS for the control size.
