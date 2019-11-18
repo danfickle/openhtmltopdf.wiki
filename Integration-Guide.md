@@ -2,7 +2,7 @@
 
 ### GETTING OPEN HTML TO PDF
 New releases of Open HTML to PDF will be distributed through Maven.  Search maven for [com.openhtmltopdf](http://mvnrepository.com/artifact/com.openhtmltopdf).
-Current maven release is ````1.0.0````. If you would like to be notified of new releases, please subscribe to the [Maven issue](https://github.com/danfickle/openhtmltopdf/issues/7).
+Current maven release is ````1.0.1````. If you would like to be notified of new releases, please subscribe to the [Maven issue](https://github.com/danfickle/openhtmltopdf/issues/7).
 [You can ask for a new release, if needed](https://github.com/danfickle/openhtmltopdf/issues/182).
 
 ### MAVEN ARTIFACTS
@@ -10,7 +10,7 @@ Add these to your maven dependencies section as needed:
 ````xml
   	<properties>
   		<!-- Define the version of OPEN HTML TO PDF in the properties section of your POM. -->  	       
-  		<openhtml.version>1.0.0</openhtml.version>
+  		<openhtml.version>1.0.1</openhtml.version>
   	</properties>
 
   	<dependency>
@@ -129,7 +129,7 @@ Then you can use one of the ````Jsoup.parse```` methods to parse HTML5 and ````W
 ````
 Then you can set the renderer document with ````builder.withW3cDocument(doc, url)```` in place of ````builder.withUri(url)````.
 
-**NOTE:** This project previously provided a JSoup DOM converter module to do the same thing. This module is now deprecated and will be removed in RC21. Please migrate now.
+**NOTE:** This project previously provided a JSoup DOM converter module to do the same thing. This module is now removed (as of 1.0.1). Please migrate now.
 
 ### PLUGGABLE HTTP CLIENT
 Open HTML to PDF makes it simple to plugin an external client for HTTP and HTTPS requests. In fact this is recommended if you are using
