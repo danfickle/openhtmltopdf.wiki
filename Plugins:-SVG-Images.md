@@ -67,5 +67,5 @@ You can also use a remote file for a sprite: `<use xlink:href="http://localhost:
 + Chrome seems to use ```display: inline-block``` while we use a default of ```block```.
 + Chrome seems to only scale if a ```viewBox``` attribute is present while we also scale if ```width```/```height``` attributes are provided.
 + ```page-break-inside: avoid``` is ignored on ```svg``` elements and they can be rendered over two or more pages.
-+ URIs (for content such as raster images) in the SVG will NOT be resolved through any URI resolver configured on the builder.
++ URIs (for content such as raster images) in the SVG will NOT be resolved through any URI resolver configured on the builder see https://github.com/danfickle/openhtmltopdf/issues/444.
 + Multiple identical SVGs are not cached, even if included using the `img` tag.
