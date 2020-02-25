@@ -2,7 +2,7 @@
 
 ### GETTING OPEN HTML TO PDF
 New releases of Open HTML to PDF will be distributed through Maven.  Search maven for [com.openhtmltopdf](http://mvnrepository.com/artifact/com.openhtmltopdf).
-Current maven release is ````1.0.1````. If you would like to be notified of new releases, please subscribe to the [Maven issue](https://github.com/danfickle/openhtmltopdf/issues/7).
+Current maven release is ````1.0.2````. If you would like to be notified of new releases, please subscribe to the [Maven issue](https://github.com/danfickle/openhtmltopdf/issues/7).
 [You can ask for a new release, if needed](https://github.com/danfickle/openhtmltopdf/issues/182).
 
 ### MAVEN ARTIFACTS
@@ -10,7 +10,7 @@ Add these to your maven dependencies section as needed:
 ````xml
   	<properties>
   		<!-- Define the version of OPEN HTML TO PDF in the properties section of your POM. -->  	       
-  		<openhtml.version>1.0.1</openhtml.version>
+  		<openhtml.version>1.0.2</openhtml.version>
   	</properties>
 
   	<dependency>
@@ -48,13 +48,6 @@ Add these to your maven dependencies section as needed:
   		<version>${openhtml.version}</version>
   	</dependency>
   	
-  	<dependency>
-  	    <!-- Optional, leave out if you do not need logging via log4j. -->
-  		<groupId>com.openhtmltopdf</groupId>
-  		<artifactId>openhtmltopdf-log4j</artifactId>
-  		<version>${openhtml.version}</version>
-  	</dependency>
-
   	<dependency>
   	    <!-- Optional, leave out if you do not need SVG support. -->
   		<groupId>com.openhtmltopdf</groupId>
@@ -212,16 +205,15 @@ SSL.
 ````
 
 ### LOGGING
-Three options are provided by Open HTML to PDF. The default is to use java.util.logging. If you prefer to output using log4j or slf4j, adapters are provided.
+Three options are provided by Open HTML to PDF. The default is to use java.util.logging. If you prefer to output using slf4j, an adapter is provided.
 Add the appropriate maven module, then at the start of your code, before calling any Open HTML to PDF methods, use this code:
 ````java
   XRLog.setLoggingEnabled(true);
 
   // For slf4j:
   XRLog.setLoggerImpl(new Slf4jLogger());
-  // or for log4j 1.2.17:
-  XRLog.setLoggerImpl(new Log4JXRLogger());    
 ````
+**NOTE:** The Log4j 1.x adapter [has been removed](https://github.com/danfickle/openhtmltopdf/commit/82bdedaf341ef3368dcebbb700a60ef870ab89b5) as of version 1.0.2 due to an unpatched CVE in Log4J 1.x.
 
 SVG AND MATHML SUPPORT
 =======
