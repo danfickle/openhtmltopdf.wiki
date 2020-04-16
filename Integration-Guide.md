@@ -133,7 +133,7 @@ as simple as adding the following code:
            private final OkHttpClient client = new OkHttpClient();
 		
             @Override
-            public HttpStream getUrl(String url) {
+            public FSStream getUrl(String url) {
                Request request = new Request.Builder()
                  .url(url)
                  .build();
@@ -141,7 +141,7 @@ as simple as adding the following code:
              try {
               final Response response = client.newCall(request).execute();
 
-              return new HttpStream() {
+              return new FSStream() {
                   @Override
                   public InputStream getStream() {
                       return response.body().byteStream();
