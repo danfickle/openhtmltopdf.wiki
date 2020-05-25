@@ -1,6 +1,3 @@
-## Version
-The notes in this document apply to RC-15 and above.
-
 ## Notes on fonts for PDF document generation
 
 + Embedded fonts must be TrueType (.ttf).
@@ -96,11 +93,11 @@ This example shows using all four of the Noto Serif (by Google) font types:
 + Specify font families in the ```font-family``` style property from most used to least used. This will mean that lesser used fonts do not always have to be loaded (provided a font metrics cache is present). Take this example - ```font-family: 'english', 'chinese', 'korean';```. The Chinese font will only be loaded if there are characters in the document not present in the English font and the Korean font will not be loaded unless the characters aren't present in English or Chinese.
 
 ## Java2D font handling
-+ Currently, Java2D only supports ttf files and they must be specified via ```@font-face``` blocks in the CSS. It may also use fonts available and registered with the OS.
++ Currently, Java2D only supports ttf files. They can be specified programatically or via `@font-face` blocks. If you want to use fonts from the environment: `builder.useEnvironmentFonts(true)`. Be careful with environment fonts, you may get different results depending on what fonts are available.
 
 ## Open issues
 + <s>Text justification support needs manual merge from [143](https://github.com/danfickle/openhtmltopdf/pull/143)</s> Implemented in RC15.
 + We need to unify the font loading and embedding as far as possible across PDF, SVG and MathML.
-+ Add programmatic methods to add fonts for Java2D renderer.
++ <s>Add programmatic methods to add fonts for Java2D renderer.</s> Implemented in 1.0.3.
 + Support OpenType when/if PDF-BOX/FONT-BOX do.
 
