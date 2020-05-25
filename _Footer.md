@@ -1,3 +1,1 @@
-<html>
-<b>Hello there</b>
-</html>
+Thank you for using this project.
