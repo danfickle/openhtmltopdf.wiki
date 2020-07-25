@@ -2,7 +2,7 @@
 
 ### GETTING OPEN HTML TO PDF
 New releases of Open HTML to PDF will be distributed through Maven.  Search maven for [com.openhtmltopdf](http://mvnrepository.com/artifact/com.openhtmltopdf).
-Current maven release is ````1.0.3````. If you would like to be notified of new releases, please subscribe to the [Maven issue](https://github.com/danfickle/openhtmltopdf/issues/7).
+Current maven release is ````1.0.4````. If you would like to be notified of new releases, please subscribe to the [Maven issue](https://github.com/danfickle/openhtmltopdf/issues/7).
 [You can ask for a new release, if needed](https://github.com/danfickle/openhtmltopdf/issues/182).
 
 ### MAVEN ARTIFACTS
@@ -10,11 +10,11 @@ Add these to your maven dependencies section as needed:
 ````xml
   	<properties>
   		<!-- Define the version of OPEN HTML TO PDF in the properties section of your POM. -->  	       
-  		<openhtml.version>1.0.3</openhtml.version>
+  		<openhtml.version>1.0.4</openhtml.version>
   	</properties>
 
   	<dependency>
-  		<!-- ALWAYS required. -->
+  		<!-- ALWAYS required, usually included transitively. -->
   		<groupId>com.openhtmltopdf</groupId>
   		<artifactId>openhtmltopdf-core</artifactId>
   		<version>${openhtml.version}</version>
@@ -205,7 +205,9 @@ SSL.
 ````
 
 ### LOGGING
-Three options are provided by Open HTML to PDF. The default is to use java.util.logging. If you prefer to output using slf4j, an adapter is provided.
+**NOTE:** There is now a [logging wiki page](https://github.com/danfickle/openhtmltopdf/wiki/Logging) with more information.
+
+Two options are provided by Open HTML to PDF. The default is to use java.util.logging. If you prefer to output using slf4j, an adaptor is provided.
 Add the appropriate maven module, then at the start of your code, before calling any Open HTML to PDF methods, use this code:
 ````java
   XRLog.setLoggingEnabled(true);
