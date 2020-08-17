@@ -2,6 +2,8 @@ The [ZXing](https://github.com/zxing/zxing) plugin provide an easy way to embed 
 
 ## Example
 
+You will need to define a size (width/height) for your object:
+
 
 ```html
 <html>
