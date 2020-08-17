@@ -70,6 +70,6 @@ For example: `on-color="0xFF0000FF" off-color="0xFFFFFFFF"`
 
 ### Encode hints
 
-You can pass rendering hint by using a `<encode-hint name="NAME" value="VALUE"></encode-hint>` element.
+You can pass rendering hints by using `<encode-hint name="NAME" value="VALUE"></encode-hint>` elements.
 
 The accepted name/value are defined in the [EncodeHintType enum](https://zxing.github.io/zxing/apidocs/com/google/zxing/EncodeHintType.html).
