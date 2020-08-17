@@ -60,7 +60,7 @@ public static void main(String... args) throws Exception {
 
 The `format` attribute is used for selecting the barcode format. You can choose the values from the [BarcodeFormat enum]( https://zxing.github.io/zxing/apidocs/com/google/zxing/BarcodeFormat.html)
 
-### on and off color
+### On and off color
 
 You can define the "on" and "off" color of your barcode by using the `on-color` and `off-color` attributes. As defined in the [MatrixToImageConfig](https://zxing.github.io/zxing/apidocs/com/google/zxing/client/j2se/MatrixToImageConfig.html#MatrixToImageConfig-int-int-) constructor, it's specified as an ARGB value as an int. 
 
