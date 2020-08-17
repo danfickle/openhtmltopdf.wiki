@@ -64,7 +64,7 @@ The `format` attribute is used for selecting the barcode format. You can choose 
 
 ### On and off color
 
-You can define the "on" and "off" color of your barcode by using the `on-color` and `off-color` attributes. As defined in the [MatrixToImageConfig](https://zxing.github.io/zxing/apidocs/com/google/zxing/client/j2se/MatrixToImageConfig.html#MatrixToImageConfig-int-int-) constructor, it's specified as an ARGB value as an int. 
+You can define the "on" and "off" color of your barcode by using the `on-color` and `off-color` attributes. As defined in the [MatrixToImageConfig](https://zxing.github.io/zxing/apidocs/com/google/zxing/client/j2se/MatrixToImageConfig.html#MatrixToImageConfig-int-int-) constructor, it's specified as an ARGB value. 
 
 For example: `on-color="0xFF0000FF" off-color="0xFFFFFFFF"`
 
