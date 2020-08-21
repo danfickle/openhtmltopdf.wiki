@@ -95,6 +95,9 @@ This example shows using all four of the Noto Serif (by Google) font types:
 ## Java2D font handling
 + Currently, Java2D only supports ttf files. They can be specified programatically or via `@font-face` blocks. If you want to use fonts from the environment: `builder.useEnvironmentFonts(true)`. Be careful with environment fonts, you may get different results depending on what fonts are available.
 
+## AutoFont
+[AutoFont is a code sample](https://github.com/danfickle/openhtmltopdf/wiki/AutoFont) that helps to pull in all the fonts in a directory rather than having to explicitly list them. 
+
 ## Open issues
 + <s>Text justification support needs manual merge from [143](https://github.com/danfickle/openhtmltopdf/pull/143)</s> Implemented in RC15.
 + We need to unify the font loading and embedding as far as possible across PDF, SVG and MathML.
