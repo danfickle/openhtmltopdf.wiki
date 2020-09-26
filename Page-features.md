@@ -193,7 +193,7 @@ table {
 }
 .continued:before {
     /**
-     * For repeated table headers (<thead> elements), show " - Continued"
+     * For repeated table headers (thead elements), show " - Continued"
      * before each table header repeat on subsequent (not initial) pages.
      * See https://github.com/danfickle/openhtmltopdf/pull/32
      */
