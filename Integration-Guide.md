@@ -229,7 +229,7 @@ For MathML support:
 ````
 
 ### IMAGE OUTPUT
-For an example of outputting to images see [issue #73](https://github.com/danfickle/openhtmltopdf/issues/73#issuecomment-291070264)
+For an example of outputting to images see [Java2D image output](https://github.com/danfickle/openhtmltopdf/wiki/Java2D-Image-Output).
 
 ### FINALLY
 Thanks for using openhtmltopdf and please feel free to file any issues you are having trouble with.
