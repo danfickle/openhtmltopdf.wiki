@@ -227,8 +227,32 @@ Add the appropriate maven module, then at the start of your code, before calling
 ````
 **NOTE:** The Log4j 1.x adapter [has been removed](https://github.com/danfickle/openhtmltopdf/commit/82bdedaf341ef3368dcebbb700a60ef870ab89b5) as of version 1.0.2 due to an unpatched CVE in Log4J 1.x.
 
-SVG AND MATHML SUPPORT
-=======
+### Character Entities
+By default XML allows the use of five character entities being ````&amp;````, ````&quot;````, ````&apos;````, ````&lt;```` and ````&gt;````.
+If you'd like to use other character entities derived from XHTML such as ````&nbsp;```` then you can use the special project doctype:
+````html
+<!DOCTYPE html PUBLIC
+ "-//OPENHTMLTOPDF//DOC XHTML Character Entities Only 1.0//EN" "">
+<html>
+<body>
+&nbsp; &yen;
+</body>
+</html>
+````
+If using MathML plugin, you can use a doctype containing both XHTML and MathML character entities:
+````html
+<!DOCTYPE html PUBLIC
+"-//OPENHTMLTOPDF//MATH XHTML Character Entities With MathML 1.0//EN"
+"">
+<html>
+<body>
+&InvisibleTimes; &DoubleRightArrow; &nbsp;
+</body>
+</html>
+````
+All other doctypes will be ignored.
+
+### SVG AND MATHML SUPPORT
 Add the appropriate maven module and include this line in your builder code for SVG support.
 ````java
   builder.useSVGDrawer(new BatikSVGDrawer());
