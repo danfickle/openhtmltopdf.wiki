@@ -129,7 +129,7 @@ Open HTML to PDF makes it simple to plugin an external client for HTTP and HTTPS
 HTTP/HTTPS resources, as the built-in Java client is showing its age. For example, to use the excellent [OkHttp](http://square.github.io/okhttp/) library is
 as simple as adding the following code:
 ````java
-     public static class OkHttpStreamFactory implements HttpStreamFactory {
+     public static class OkHttpStreamFactory implements FSStreamFactory {
            private final OkHttpClient client = new OkHttpClient();
 		
             @Override
@@ -163,6 +163,16 @@ as simple as adding the following code:
 ````
 Then use ````builder.useHttpStreamImplementation(new OkHttpStreamFactory())````.
 The library should close the reader or stream when it is finished with it.
+
+NOTE: You can also use the `useProtocolsStreamImplementation` method to add stream support for other protocols including app-specific ones:
+````
+// Here the buildFSStreamForS3 method is provided by your app to open an AWS S3 
+// readable stream to a file in your images bucket.
+builder.useProtocolsStreamImplementation(uri -> buildFSStreamForS3("images", uri), "s3image");
+
+// Then you can use your custom protocol.
+<img src="s3image:test.jpg" alt="..."/>
+````
 
 ### CACHE BETWEEN RUNS (REMOVED)
 IMPORTANT (1): This cache system should now be considered deprecated as it is not thread safe. It will be replaced with a simple byte array cache system in the future.
