@@ -37,6 +37,9 @@ div {
   background-attachment: scroll;
   background-size: cover, 25% 70%;
 }
+div.lg {
+  background-image: linear-gradient(to top, red, green, blue);
+}
 ````
 
 ### Developer notes
