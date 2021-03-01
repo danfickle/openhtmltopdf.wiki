@@ -322,6 +322,52 @@ More content on a named page<br/>
 ````
 Still missing is ```-fs-keep-wfsith-inline```, as I haven't yet figured out its functionality.
 
+## Re-assigning running elements
+By default, the first running element **on a page** specified with the matching running position is used for margin box content. This means that you can re-assign margin box content on subsequent pages. If you simply want content to be available to all pages, add the running elements as the first children of the body element.
+
+````html
+<html>
+<head>
+<style>
+@page {
+  margin: 20px;
+  @bottom-left {
+    content: element(footer);
+  }
+}
+.footer {
+  position: running(footer);
+}
+</style>
+</head>
+<body>
+  PAGE 1
+
+  <!-- This is the footer running block for page 1.
+       If it was not present no footer would be shown on page 1. -->
+  <div class="footer">
+    FOOTER1
+  </div>
+
+  <div style="page-break-before: always;">PAGE 2</div>
+
+  <!-- This is the footer running block for page 2.
+       If it was not present, 'FOOTER1' would be used. -->
+  <div class="footer">
+    FOOTER2
+  </div>
+
+  <div style="page-break-before: always;">PAGE 3</div>
+
+  <!-- This is the footer running block for page 3.
+       If it was not present, 'FOOTER2' would be used. -->
+  <div class="footer">
+    FOOTER3
+  </div>
+</body>
+</html>
+````
+
 ## Open issues
 + [#238](https://github.com/danfickle/openhtmltopdf/issues/238) ```page:last``` is not supported. Support could be complicated by the fact that empty pages are removed late in the rendering process.
 + <s>[#233](https://github.com/danfickle/openhtmltopdf/issues/233) White page added with named page.</s> - Add a CSS rule: `body { margin-top: 0; }` as a simple workaround.
