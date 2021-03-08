@@ -3,19 +3,15 @@
 An [overview of PDF/A at Wikipedia](https://en.wikipedia.org/wiki/PDF/A).
 
 This project is capable of generating PDFs compliant with the following standards:
-+ PDF/A1b
-+ PDF/A1a
-+ PDF/A2b
-+ PDF/A2a
-+ PDF/A2u
++ PDF/A-1b & PDF/A-1a
++ PDF/A-2b, PDF/A-2a & PDF/A-2u
++ PDF/A-3b, PDF/A-3a & PDF/A-3u
 
 ## Example
 ````java
-            PdfAConformance conform = PdfAConformance.PDFA_1_A;
             PdfRendererBuilder builder = new PdfRendererBuilder();
             builder.useFastMode();
-            builder.usePdfVersion(conform.getPart() == 1 ? 1.4f : 1.5f);
-            builder.usePdfAConformance(conform);
+            builder.usePdfAConformance(PdfAConformance.PDFA_1_A);
             builder.useFont(new File("target/test/artefacts/Karla-Bold.ttf"), "TestFont");
             builder.withHtmlContent(html, PdfATester.class.getResource("/html/").toString());
     
@@ -32,7 +28,7 @@ This project is capable of generating PDFs compliant with the following standard
 
 + The required color profile is not distributed with this project, but can be downloaded from [PDFBOX source tree](https://svn.apache.org/viewvc/pdfbox/trunk/examples/src/main/resources/org/apache/pdfbox/resources/pdfa/). 
 + PDF/A 1 (PDF/A1a, PDF/A1b) standards specified a PDF standard version of 1.4. This version does not support transparency in images, so you must not include transparent images. See code example below showing how to pre-process an image to remove alpha channel.
-+ The versions ending in a (PDF/A1a, PDF/A2a) are meant to be accessible and are tagged. Therefore, all the guidelines from the [PDF/UA wiki page](https://github.com/danfickle/openhtmltopdf/wiki/PDF-Accessibility-(PDF-UA,-WCAG,-Section-508)-Support) apply.
++ The versions ending in a (PDF/A-1a, PDF/A-2a, PDF/A-3a) are meant to be accessible and are tagged. Therefore, you should follow the guidelines from the [PDF/UA wiki page](https://github.com/danfickle/openhtmltopdf/wiki/PDF-Accessibility-(PDF-UA,-WCAG,-Section-508)-Support) whether you set the UA accessiblity flag (`builder.usePdfUaAccessbility(true)`) or not.
 + In all cases, the built-in fonts are not available and you must supply your own.
 
 ## Testing
