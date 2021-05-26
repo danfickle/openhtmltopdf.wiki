@@ -141,7 +141,7 @@ This project is now able to produce PDF documents which are accessible to screen
 + This implementation does not yet cover form controls, such as the `input` element.
 
 ## Testing
-+ Test your output documents with the [PDF Accessibility Checker or PAC](https://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html). This is Windows software and is free (though not open-source). Pay special attention to the screen-reader preview (making sure the text in the proper order and markup).
++ Test your output documents with the [PDF Accessibility Checker or PAC](https://www.access-for-all.ch/en/pdf-accessibility-checker.html). This is Windows software and is free (though not open-source). Pay special attention to the screen-reader preview (making sure the text in the proper order and markup).
 + Test with Acrobat Pro, if available.
 + Also consider testing with actual screen-reader software.
 
