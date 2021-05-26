@@ -111,6 +111,7 @@ This project is now able to produce PDF documents which are accessible to screen
             PdfRendererBuilder builder = new PdfRendererBuilder();
             builder.useFastMode(); // required
             builder.usePdfUaAccessbility(true); // required
+            builder.usePdfAConformance(PdfRendererBuilder.PdfAConformance.PDFA_3_U); // may be required: select the level of conformance
             // Remember to add one or more fonts.
             builder.useFont(new File("path/to/font.ttf"), "TestFont");
             builder.withHtmlContent(html, baseUrl);
