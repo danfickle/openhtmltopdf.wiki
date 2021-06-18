@@ -1,5 +1,3 @@
-**NOTE:** This documentation will be correct as of version 1.0.4.
-
 ## Default logging (java.util.logging)
 
 By default log messages are sent to a `java.util.logging.Logger`. The `Logger` instances are configured to output to the `stderr` console with a format of `{1} {2}:: {5}` where `{1}` is the logger name (starting with com.openhtmltopdf), `{2}` is the log level and `{5}` is the log message. A typical log message is output below:
