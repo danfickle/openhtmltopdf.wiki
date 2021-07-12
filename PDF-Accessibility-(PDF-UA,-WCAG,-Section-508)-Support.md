@@ -1,4 +1,4 @@
-**Note:** PDF/UA support was released with RC-18.
+**Note:** PDF/UA only documents have not been compliant in recent releases due to missing Dublin Core metadata (see [#707](https://github.com/danfickle/openhtmltopdf/issues/707). This will be fixed in version `1.0.10`. In the meantime PDF/UA documents which also use PDF/A compliance should continue to work.
 
 This project is now able to produce PDF documents which are accessible to screen readers, in compliance with standards like PDF/UA, Section 508 and WCAG 2. As well as being important to screen-reader users, many governments now require that PDF documents submitted be accessible.
 
