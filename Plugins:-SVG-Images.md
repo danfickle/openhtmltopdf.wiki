@@ -54,7 +54,7 @@ public static void main(String... args) throws Exception {
 Openhtmltopdf supports sprites. You can use it like this (note this example requires external resource requests to be enabled): 
 
 ```
-<svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" width="20" height="20">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20">
    <use xlink:href="img/sprites/brands.svg#my-awesome-brand"></use>
 </svg>
 ```
