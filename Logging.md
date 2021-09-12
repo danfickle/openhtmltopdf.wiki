@@ -5,6 +5,8 @@ By default log messages are sent to a `java.util.logging.Logger`. The `Logger` i
 com.openhtmltopdf.load INFO:: Loading font(TestFont) from PDFont supplier now.
 ````
 
+As of version `1.0.10`, the default log format for messages with an associated exception will be `{1} {2}:: {5} => {6}:: {7}` where `{6}` is the exception class name and `{7}` is the exception message.
+
 ### Changing the log level
 
 You probably don't want to log at the default INFO level as it will be too verbose. To change the log level for all loggers you can use this code:
