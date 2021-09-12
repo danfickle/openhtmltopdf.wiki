@@ -65,5 +65,7 @@ Footnotes are content moved to the bottom of the current page, leaving behind a 
 
 ## Issues
 + There is currently no way to reset a counter on each page.
++ Footnotes are not PDF/UA compliant.
++ Footnotes in Java2D single page mode are interleaved throughout the document at virtual page breaks.
 
 
