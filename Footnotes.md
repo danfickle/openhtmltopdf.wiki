@@ -1,4 +1,4 @@
-**NOTE**: Page footnotes, which will be available (in beta) from version `1.0.10`, were implemented in [PR#711](https://github.com/danfickle/openhtmltopdf/pull/711). Please report any issues with footnotes.
+**NOTE**: Page footnotes, which became available (in beta) in version `1.0.10`, were implemented in [PR#711](https://github.com/danfickle/openhtmltopdf/pull/711). Please report any issues with footnotes. You can try footnote support online in the [footnotes sample on the sandbox](https://sandbox.openhtmltopdf.com/?file=footnotes.htm).
 
 ## What are footnotes
 Footnotes are content moved to the bottom of the current page, leaving behind a footnote call which links to the page footer content.
