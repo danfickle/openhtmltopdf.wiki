@@ -17,8 +17,9 @@ public class Demo {
         // This shows how to get the URL of a resource (which must exist)
         String resBaseUri = Demo.class.getResource("/pdf/base-uri.htm").toString();
 
-        // And this shows how to get the URL of a normal file
+        // Alternatively, this shows how to get the URL of a normal file
         // In this case, we reuse the source project in our home directory
+        // IMPORTANT: The following two lines are not needed if using a resource folder as base directory (see above instead)
         String home = System.getProperty("user.home");
         String fileBaseUri = Paths.get(home + "/demo-project/src/main/resources/pdf/base-uri.htm").toUri().toString();
 
