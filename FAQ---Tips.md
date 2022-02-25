@@ -1,3 +1,44 @@
+### Base URI for `withHtmlContent` method
+The easiest way to get the `baseUri` argument for the `withHtmlContent` method is to create an empty or dummy (content not important) file in the folder you wish to use as base directory.
+
+The following example assumes the following files are present at the base of the resources folder which is typically `src/main/resources` when using Maven.
++ `/pdf/` - base directory for our generator related resources
++ `/pdf/base-uri.htm` - dummy file to resolve uri, may be empty, however a useful comment is suggested
++ `/pdf/images/`
++ `/pdf/images/image.jpg` - Sample image, we will include this image using a relative path
+
+````java
+public class Demo {
+    // Typically our html is created using a template engine
+    // We can use relative URLs such as "./images/image.jpg"
+    private static final String HTML = "<html><body><img alt=\"Demo\" src=\"./images/image.jpg\"/></body></html>";
+
+    public byte[] createPDF() {
+        // This shows how to get the URL of a resource (which must exist)
+        String resBaseUri = Demo.class.getResource("/pdf/base-uri.htm").toString();
+
+        // And this shows how to get the URL of a normal file
+        // In this case, we reuse the source project in our home directory
+        String home = System.getProperty("user.home");
+        String fileBaseUri = Paths.get(home + "/demo-project/src/main/resources/pdf/base-uri.htm").toUri().toString();
+
+        try (ByteArrayOutputStream os = new ByteArrayOutputStream()) {
+            PdfRendererBuilder builder = new PdfRendererBuilder();
+
+            // We use the URL to the empty resource as the baseUri argument
+            // Could also change to fileBaseUri to use normal file
+            builder.withHtmlContent(HTML, resBaseUri);
+            builder.toStream(os);
+            builder.run();
+
+            return os.toByteArray();
+        }
+    }
+}
+````
+Tip derived from [#631](https://github.com/danfickle/openhtmltopdf/issues/631)
+
+
 ### Image link
 If you require a plain image link, you can make the surrounding `a` tag `inline-block` and turn off text decorations. Also remove any whitespace between the `a` tag and `img` tag.
 ````html
