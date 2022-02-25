@@ -13,7 +13,7 @@ public class Demo {
     // We can use relative URLs such as "./images/image.jpg"
     private static final String HTML = "<html><body><img alt=\"Demo\" src=\"./images/image.jpg\"/></body></html>";
 
-    public byte[] createPDF() {
+    public byte[] createPDF() throws IOException {
         // This shows how to get the URL of a resource (which must exist)
         String resBaseUri = Demo.class.getResource("/pdf/base-uri.htm").toString();
 
