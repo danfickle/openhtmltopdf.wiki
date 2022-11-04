@@ -77,3 +77,13 @@ You register dom mutators with the builder:
 builder.addDOMMutator(domChanger);
 ````
 Tip related to [#736](https://github.com/danfickle/openhtmltopdf/issues/736)
+
+### I am running out of memory, what should I do?
+Mitigate Java heap space errors or `OutOfMemoryException` by supplying a PDDocument with custom memory settings.
+````java
+final PdfRendererBuilder pdfRendererBuilder = new PdfRendererBuilder();
+// Limits virtual memory usage to 16 MB, the rest will go to temp files.
+final int MAX_MEMORY_BYTES = 16 * 1024 * 1024;
+final PDDocument document = new PDDocument(MemoryUsageSetting.setupMixed(MAX_MEMORY_BYTES));
+pdfRendererBuilder.usePDDocument(document);
+````
