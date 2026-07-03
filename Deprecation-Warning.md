@@ -1,0 +1,1 @@
+This project is no longer maintained. Please switch to the more actively maintained fork at https://github.com/openhtmltopdf/openhtmltopdf.
